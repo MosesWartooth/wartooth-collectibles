@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://moseswartooth.github.io/wartooth-collectibles/sitemap.xml
