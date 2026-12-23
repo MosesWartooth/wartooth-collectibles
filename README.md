@@ -1,6 +1,6 @@
 # Wartooth Collectibles
 
-Public hub for Wartooth Collectibles, an independent Pokémon TCG shop in Lufkin, Texas. The site points collectors to the eBay store and Instagram, and publishes evergreen collector guides.
+Public hub for Wartooth Collectibles, an independent Pokémon TCG shop in East Texas. The site points collectors to the eBay store and Instagram, and publishes evergreen collector guides.
 
 Official links live in `src/data/platforms.ts`. Add a future storefront by appending one object with a real URL. Pages, the footer, and structured data all read that list.
 

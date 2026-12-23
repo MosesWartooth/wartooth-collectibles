@@ -115,7 +115,8 @@ export async function checkSite(publicDir: string): Promise<void> {
   if (!home.includes("What We Carry")) fail("Missing category heading");
   if (!home.includes("Why Collectors Trust Wartooth")) fail("Missing trust heading");
   if (!home.includes(escapeHtml(disclaimer))) fail("Missing trademark disclaimer");
-  if (!home.includes("Lufkin, Texas")) fail("Missing location");
+  if (!home.includes("from East Texas")) fail("Missing East Texas location");
+  if (home.includes("Lufkin")) fail("Home page still names Lufkin");
   if (!home.includes("100% positive feedback")) fail("Missing feedback record");
   if (!home.includes("1,800+")) fail("Missing items sold");
   if (!home.includes("Shop the eBay Store")) fail("Missing primary CTA");
@@ -142,8 +143,9 @@ export async function checkSite(publicDir: string): Promise<void> {
   const sameAs = store.sameAs as string[];
   if (sameAs.length !== platforms.length) fail("sameAs does not match platforms");
   if (!sameAs.includes(ebayStoreUrl) || !sameAs.includes(instagramUrl)) fail("sameAs URLs are wrong");
-  const address = store.address as { addressLocality: string; addressRegion: string };
-  if (address.addressLocality !== "Lufkin" || address.addressRegion !== "TX") fail("Address schema is wrong");
+  const address = store.address as { addressLocality?: string; addressRegion?: string; addressCountry?: string };
+  if (address.addressLocality) fail("Address schema still names a town");
+  if (address.addressRegion !== "Texas" || address.addressCountry !== "US") fail("Address schema is wrong");
   const faq = graph["@graph"].find((node) => node["@type"] === "FAQPage") as {
     mainEntity: Array<{ name: string; acceptedAnswer: { text: string } }>;
   };
@@ -193,6 +195,7 @@ export async function checkSite(publicDir: string): Promise<void> {
     if (!/\.(html|css|txt|xml|svg)$/.test(file) && !file.endsWith(".nojekyll")) continue;
     const text = await readFile(file, "utf8");
     if (text.includes("grok.me")) fail(`${file} still contains a grok.me URL`);
+    if (text.includes("Lufkin")) fail(`${file} still names Lufkin`);
   }
   await stat(join(publicDir, "images/ebay-store-banner.webp"));
   await stat(join(publicDir, "images/mascot-banner.webp"));

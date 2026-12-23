@@ -30,8 +30,7 @@ export function storeNode(): unknown {
     foundingDate: "2016",
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Lufkin",
-      addressRegion: "TX",
+      addressRegion: "Texas",
       addressCountry: "US",
     },
     areaServed: {

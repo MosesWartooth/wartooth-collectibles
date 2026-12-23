@@ -34,7 +34,7 @@ export const instagramUrl = "https://www.instagram.com/wartoothcollectibles/";
 export const defaultTitle = "Wartooth Collectibles | Pokémon TCG Cards & PSA Slabs";
 
 export const defaultDescription =
-  "Independent Pokémon card shop in Lufkin, Texas. Authentic PSA-graded slabs and Near Mint singles, shipped nationwide. Shop Wartooth Collectibles on eBay.";
+  "Independent Pokémon card shop in East Texas. Authentic PSA-graded slabs and Near Mint singles, shipped nationwide. Shop Wartooth Collectibles on eBay.";
 
 export const publishedIso = "2026-12-20";
 

@@ -13,7 +13,7 @@ export const faqItems: FaqItem[] = [
     id: "location",
     question: "Where is Wartooth Collectibles located?",
     answer:
-      "Wartooth Collectibles is based in Lufkin, Texas, and ships nationwide across the United States. Orders are placed through the eBay store.",
+      "Wartooth Collectibles is based in East Texas, and ships nationwide across the United States. Orders are placed through the eBay store.",
   },
   {
     id: "authentic",
@@ -37,7 +37,7 @@ export const faqItems: FaqItem[] = [
     id: "slabs",
     question: "How are PSA slabs protected for shipping?",
     answer:
-      "Every graded card is immediately placed in a protective plastic sleeve to prevent scuffs, scratches, and blemishes. Cards are then carefully packaged and shipped fast and securely from Lufkin, Texas.",
+      "Every graded card is immediately placed in a protective plastic sleeve to prevent scuffs, scratches, and blemishes. Cards are then carefully packaged and shipped fast and securely from East Texas.",
   },
   {
     id: "near-mint",
@@ -49,7 +49,7 @@ export const faqItems: FaqItem[] = [
     id: "ordering",
     question: "How do I order?",
     answer:
-      "Open the Wartooth Collectibles eBay store, choose a listing, and check out on eBay. eBay handles the purchase. The shop ships the card from Lufkin, Texas.",
+      "Open the Wartooth Collectibles eBay store, choose a listing, and check out on eBay. eBay handles the purchase. The shop ships the card from East Texas.",
   },
   {
     id: "ratings",
@@ -61,7 +61,7 @@ export const faqItems: FaqItem[] = [
     id: "shipping-area",
     question: "Do you ship outside the United States?",
     answer:
-      "The shop ships nationwide across the United States from Lufkin, Texas. If an international option is offered, it is shown on that eBay listing. Nationwide U.S. shipping is the standard.",
+      "The shop ships nationwide across the United States from East Texas. If an international option is offered, it is shown on that eBay listing. Nationwide U.S. shipping is the standard.",
   },
   {
     id: "affiliation",

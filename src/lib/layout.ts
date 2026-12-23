@@ -85,7 +85,7 @@ export function footer(): string {
   <div class="wrap footer-grid">
     <div class="footer-brand">
       <p class="footer-name">Wartooth Collectibles</p>
-      <p>Authentic Pokémon TCG singles and PSA-graded slabs from Lufkin, Texas.</p>
+      <p>Authentic Pokémon TCG singles and PSA-graded slabs from East Texas.</p>
     </div>
     <nav aria-label="Footer">
       <p class="footer-label">Explore</p>
@@ -97,7 +97,7 @@ export function footer(): string {
     </nav>
   </div>
   <div class="wrap footer-base">
-    <p class="footer-location">Based in Lufkin, Texas. Ships nationwide across the United States.</p>
+    <p class="footer-location">Based in East Texas. Ships nationwide across the United States.</p>
     <p class="disclaimer">${escapeHtml(disclaimer)}</p>
     <p class="copyright">© 2026 ${escapeHtml(siteName)}. All rights reserved.</p>
   </div>

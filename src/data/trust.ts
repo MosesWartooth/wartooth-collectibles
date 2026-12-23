@@ -28,8 +28,8 @@ export const trustPoints: TrustPoint[] = [
     text: "Cards are verified authentic, carefully packaged, and shipped fast and securely.",
   },
   {
-    title: "From Lufkin, nationwide",
-    text: "Founded in Lufkin, Texas in 2016. Selling on eBay since January 2017. Ships nationwide across the United States.",
+    title: "From East Texas, nationwide",
+    text: "Founded in East Texas in 2016. Selling on eBay since January 2017. Ships nationwide across the United States.",
   },
   {
     title: "An independent shop",

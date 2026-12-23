@@ -48,7 +48,7 @@ export const guides: Guide[] = [
         heading: "How Wartooth handles a graded card",
         paragraphs: [
           "Every graded card at Wartooth Collectibles is placed in a protective plastic sleeve as soon as it is ready to sell. The sleeve is there to keep the slab itself from picking up scuffs, scratches, and blemishes. The card inside a PSA 10 can stay a 10 while the plastic case gets marked up in a bin or a mailer. A sleeve is a simple way to keep the holder looking the way it did in the photos.",
-          "The rest of the promise is the same one used for raw cards. Cards are authentic, verified, carefully packaged, and shipped fast and securely from Lufkin, Texas, to buyers across the United States.",
+          "The rest of the promise is the same one used for raw cards. Cards are authentic, verified, carefully packaged, and shipped fast and securely from East Texas, to buyers across the United States.",
         ],
       },
       {
@@ -92,7 +92,7 @@ export const guides: Guide[] = [
       {
         heading: "Packing a raw card for the mail",
         paragraphs: [
-          "A raw card needs more between it and the mailbox than a slab does, because the card face is exposed. Careful packaging means the card is protected from bends, corner dings, and surface scuffs in transit. Wartooth's standard on every order is the same: cards are carefully packaged and shipped fast and securely from Lufkin, Texas.",
+          "A raw card needs more between it and the mailbox than a slab does, because the card face is exposed. Careful packaging means the card is protected from bends, corner dings, and surface scuffs in transit. Wartooth's standard on every order is the same: cards are carefully packaged and shipped fast and securely from East Texas.",
           "As general hobby practice, collectors expect a soft sleeve at minimum, and most careful shipments add something rigid so a mailer cannot crease the card. When you compare sellers, look for one who talks about packaging plainly and whose description and shipping ratings stay consistent. Wartooth's eBay seller ratings are 5.0/5.0 on accurate description, shipping speed, shipping cost, and communication.",
         ],
       },
@@ -166,7 +166,7 @@ export const guides: Guide[] = [
       {
         heading: "What Wartooth does",
         paragraphs: [
-          "Every graded card is immediately placed in a protective plastic sleeve to prevent scuffs, scratches, and blemishes. That is the shop's standard, not an add-on. The sleeve stays on for storage and for the trip from Lufkin to your mailbox.",
+          "Every graded card is immediately placed in a protective plastic sleeve to prevent scuffs, scratches, and blemishes. That is the shop's standard, not an add-on. The sleeve stays on for storage and for the trip from East Texas to your mailbox.",
           "The rest of the promise matches the raw cards. Cards are authentic, verified, carefully packaged, and shipped fast and securely.",
         ],
       },
@@ -187,10 +187,10 @@ export const guides: Guide[] = [
   },
   {
     slug: "ordering-and-shipping-on-ebay",
-    title: "How to order, and how shipping from Lufkin works",
+    title: "How to order, and how shipping from East Texas works",
     seoTitle: "Ordering and Shipping on eBay",
     description:
-      "Wartooth Collectibles sells through its eBay store and ships nationwide from Lufkin, Texas. How checkout, seller ratings, and packaging fit together.",
+      "Wartooth Collectibles sells through its eBay store and ships nationwide from East Texas. How checkout, seller ratings, and packaging fit together.",
     related: ["protective-slab-sleeving", "near-mint-singles"],
     sections: [
       {
@@ -210,7 +210,7 @@ export const guides: Guide[] = [
       {
         heading: "Where the package leaves from",
         paragraphs: [
-          "Packages leave Lufkin, Texas. The shop ships nationwide across the United States. Handling time and the carrier are the ones shown on the eBay listing you buy. The shop's own standard is fast, secure shipping, and shipping speed is part of that 5.0 seller rating.",
+          "Packages leave East Texas. The shop ships nationwide across the United States. Handling time and the carrier are the ones shown on the eBay listing you buy. The shop's own standard is fast, secure shipping, and shipping speed is part of that 5.0 seller rating.",
           "eBay also gives buyers a purchase-protection process for items that do not arrive or do not match the listing. That is eBay's program. Read the listing, keep the conversation on eBay, and you stay inside it.",
         ],
       },

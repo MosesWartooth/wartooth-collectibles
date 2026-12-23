@@ -121,8 +121,8 @@ export function renderHome(): string {
   <div class="wrap">
     <div class="hero-layout">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> Lufkin, Texas · Founded ${foundingYear}</p>
-        <h1 id="hero-title">Authentic Pokémon TCG cards and PSA-graded slabs from Lufkin, Texas</h1>
+        <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> East Texas · Founded ${foundingYear}</p>
+        <h1 id="hero-title">Authentic Pokémon TCG cards and PSA-graded slabs from East Texas</h1>
         <p class="lede">Wartooth Collectibles is an independent shop selling verified Pokémon singles and PSA-graded slabs. Every graded card is sleeved, every order is packed with care, and the listings live on eBay.</p>
         <div class="cta-row">
           ${externalAnchor(primary.href, primary.cta, "btn btn-primary")}
@@ -174,7 +174,7 @@ export function renderHome(): string {
     ${sectionHead(
       "03  ·  The record",
       "Why Collectors Trust Wartooth",
-      "A public eBay history from Lufkin, Texas, plus the packing standard on every graded card.",
+      "A public eBay history from East Texas, plus the packing standard on every graded card.",
       "trust-title",
     )}
     <div class="trust-layout">
@@ -203,7 +203,7 @@ export function renderHome(): string {
 <section class="band" id="about" aria-labelledby="about-title">
   <div class="wrap">
     ${sectionHead(
-      "05  ·  Lufkin, Texas",
+      "05  ·  East Texas",
       "The Shop Behind the Cards",
       `Founded in ${foundingYear} and selling on eBay since ${ebaySince}. Wartooth Collectibles is an independent reseller shipping nationwide across the United States.`,
       "about-title",
@@ -274,7 +274,7 @@ export function renderGuidesIndex(): string {
     </nav>
     <p class="eyebrow">Evergreen notes from the shop</p>
     <h1>Pokémon card collector guides</h1>
-    <p class="lede">How Wartooth Collectibles handles PSA slabs, Near Mint singles, vintage and modern sets, sleeves, and shipping from Lufkin. No live prices. Those stay on eBay.</p>
+    <p class="lede">How Wartooth Collectibles handles PSA slabs, Near Mint singles, vintage and modern sets, sleeves, and shipping from East Texas. No live prices. Those stay on eBay.</p>
   </div>
 </article>
 <section class="band" aria-label="Guide list">
